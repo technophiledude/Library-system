@@ -1,0 +1,16 @@
+{
+    "books": [
+        {
+            "book_id": "1111",
+            "title": "Old man and the sea",
+            "author": "Ernest",
+            "is_available": true
+        },
+        {
+            "book_id": "1121",
+            "title": "Linux for network engineers",
+            "author": "David Bombal",
+            "is_available": true
+        }
+    ]
+}
